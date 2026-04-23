@@ -1,0 +1,7 @@
+{
+  "name": "ai-future-city",
+  "framework": "create-react-app",
+  "rootDirectory": "frontend",
+  "installCommand": "npm install",
+  "buildCommand": "npm run build"
+}
